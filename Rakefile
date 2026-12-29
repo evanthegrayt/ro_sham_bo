@@ -17,11 +17,10 @@ Rake::TestTask.new do |t|
   t.test_files = FileList["test/**/*_test.rb"]
 end
 
-# TODO: Add documentation.
-# RDoc::Task.new do |rdoc|
-#   rdoc.main = 'README.md'
-#   rdoc.rdoc_dir = 'doc'
-#   rdoc.rdoc_files.include('README.md', 'lib/**/*.rb')
-# end
+RDoc::Task.new do |rdoc|
+  rdoc.main = "README.md"
+  rdoc.rdoc_dir = "doc"
+  rdoc.rdoc_files.include("README.md", "lib/**/*.rb")
+end
 
 task default: :test
