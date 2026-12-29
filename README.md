@@ -113,6 +113,11 @@ The rules are standard rock, paper, scissors rules.
 - Paper beats Rock
 - Two of a kind results in a draw
 
+## API documentation
+From a checkout, run `bundle install` and `bundle exec rake rdoc`.
+Open `doc/index.html` and select `RoShamBo` to see the constructor,
+accepted moves, scoring rules and return values.
+
 ## Reporting Bugs
 This was just a fun project for me to work on, but if you find problems, please
 [create an
